@@ -4,6 +4,12 @@
 
 Most of my public work applies this to legal operations (LawFirm OS) and to structured study of Scripture (Logos). Everything here runs locally on synthetic or public data, and every featured repository ships with automated tests.
 
+## Centerpiece: Digital Asset Directory (DAD)
+
+[**DAD**](https://github.com/lowelltwong-alt/Digital-Assett-Directory) is the system that ties my work together. It scans my local drives and GitHub repositories, catalogs every reusable asset (agents, skills, prompts, workflows, schemas, tests, lessons learned) into a governed knowledge graph, and answers questions like *"What have I already built that solves this?"*, *"Which two assets combine into something new?"*, and *"What should an AI agent read before it starts this build?"* AI agents reach it through a local, read-only-by-default MCP server.
+
+Built with Python and Rust, SHA-256 content identity, lifecycle tracking, MCP, and a large automated test suite.
+
 ## Featured projects
 
 | Project | What it does | Built with |
@@ -34,5 +40,5 @@ These are reference builds and prototypes. They use synthetic or public data onl
 
 - [Full map of public repositories](./PUBLIC_REPO_MAP.md)
 - [Capability evidence](./registry/portfolio-capability-evidence.json)
-- Private systems, available for review on request: [DAD](https://github.com/lowelltwong-alt/Digital-Assett-Directory), a governed catalog of reusable agents, skills, and workflows with a local MCP server, and [Albert Mock Trial](https://github.com/lowelltwong-alt/Albert-Trial-Simulation-System), a synthetic case graph with deterministic replay and audit.
+- Private system, available for review on request: [Albert Mock Trial](https://github.com/lowelltwong-alt/Albert-Trial-Simulation-System), a synthetic case graph with deterministic replay and audit.
 - For AI reviewers and coding agents: start at the [AI Front Door](./AI_FRONT_DOOR.md). It routes to the source files and tests behind each claim.
