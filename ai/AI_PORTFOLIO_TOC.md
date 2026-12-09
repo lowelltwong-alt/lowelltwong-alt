@@ -22,9 +22,9 @@ Use this after `AI_FRONT_DOOR.md`. The canonical inventory is `registry/profile-
 
 ## Classification and authority
 
-Use public repos as evidence only for their own stated scope. LawFirm OS Semantic Substrate is the public control-plane route for LawFirm OS. Logos Governance Architecture owns cross-repo governance; Logos Scripture Graph owns its data-plane substrate. AIRCA is supporting decision architecture, not a flagship. `lairca-logos-grounded-theological-model` is archived.
+Use public repos as evidence only for their own stated scope. LawFirm OS Semantic Substrate is the public control-plane route for LawFirm OS. Logos Governance Architecture owns cross-repo governance; Logos Scripture Graph owns its data-plane substrate. AIRCA is supporting decision architecture, not a flagship.
 
-All 18 public repositories are listed in `PUBLIC_REPO_MAP.md`, including prototypes, scaffolds, and archives. A route's maturity label constrains its claim: a scaffold is not an implementation, a prototype is not production proof, and a public repository does not imply deployment.
+All 17 public repositories are listed in `PUBLIC_REPO_MAP.md`, including prototypes, scaffolds, and archives. A route's maturity label constrains its claim: a scaffold is not an implementation, a prototype is not production proof, and a public repository does not imply deployment.
 
 ## Interpretation constraints
 

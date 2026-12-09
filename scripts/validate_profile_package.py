@@ -35,7 +35,7 @@ except ImportError as error:  # pragma: no cover - explicit operator failure
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY_PATH = ROOT / "registry" / "profile-repo-routing-registry.json"
 CAPABILITIES_PATH = ROOT / "registry" / "portfolio-capability-evidence.json"
-RECEIPT_PATH = ROOT / "registry" / "releases" / "content-candidate-public-safe-20260910.json"
+RECEIPT_PATH = ROOT / "registry" / "releases" / "content-candidate-public-safe-20261209.json"
 RELEASES_DIR = ROOT / "registry" / "releases"
 PORTABLE_PATH = ROOT / "registry" / "portable-workflow-patterns.json"
 PORTABLE_SCHEMA_PATH = ROOT / "registry" / "schemas" / "portable-workflow-patterns.schema.json"
