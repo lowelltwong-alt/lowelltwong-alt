@@ -2,9 +2,9 @@
   "$schema": "schemas/profile-routing.schema.json",
   "schema_version": "2.0.0",
   "registry_id": "lowelltwong-alt.profile-routing.v2",
-  "observed_at": "2026-09-10T15:07:21Z",
+  "observed_at": "2026-12-09T21:10:00Z",
   "inventory_source": "https://api.github.com/users/lowelltwong-alt/repos?per_page=100&type=owner",
-  "public_inventory_count": 18,
+  "public_inventory_count": 17,
   "controlled_aliases": [
     "graph_engineering",
     "knowledge_graphs",
@@ -282,47 +282,6 @@
       "access": "anonymous_public",
       "non_claims": [
         "Candidate-only maturity."
-      ],
-      "pin_policy": "exact_default_head"
-    },
-    {
-      "name": "lairca-logos-grounded-theological-model",
-      "canonical_url": "https://github.com/lowelltwong-alt/lairca-logos-grounded-theological-model",
-      "visibility": "public",
-      "delivery": "archive",
-      "maturity": "archived",
-      "validation_state": "not_applicable",
-      "priority": {
-        "value": "archive",
-        "reason": "Historical attribution context."
-      },
-      "capability_tags": [
-        "legacy_theological_model"
-      ],
-      "claim_ids": [
-        "repo.lairca.scope"
-      ],
-      "pinned_public_sha": "84bb0478c84b04df838114fc50703baa7d3f3f7a",
-      "observed_at": "2026-08-27T20:03:00Z",
-      "evidence_routes": [
-        {
-          "sha": "84bb0478c84b04df838114fc50703baa7d3f3f7a",
-          "canonical_path": "README.md",
-          "canonical_url": "https://github.com/lowelltwong-alt/lairca-logos-grounded-theological-model/blob/84bb0478c84b04df838114fc50703baa7d3f3f7a/README.md",
-          "observation_time": "2026-08-27T20:03:00Z",
-          "evidence_class": "source_owned_public",
-          "access_level": "anonymous_public",
-          "source_owned": true,
-          "generated": false,
-          "non_claims": [
-            "Archived context only."
-          ],
-          "repository": "lairca-logos-grounded-theological-model"
-        }
-      ],
-      "access": "anonymous_public",
-      "non_claims": [
-        "Not current architecture authority."
       ],
       "pin_policy": "exact_default_head"
     },
@@ -1484,33 +1443,6 @@
       "access": "anonymous_public",
       "non_claims": [
         "No release result claim."
-      ]
-    },
-    {
-      "id": "repo.lairca.scope",
-      "statement": "Archived public attribution context.",
-      "source_repositories": [
-        "lairca-logos-grounded-theological-model"
-      ],
-      "evidence_routes": [
-        {
-          "sha": "84bb0478c84b04df838114fc50703baa7d3f3f7a",
-          "canonical_path": "README.md",
-          "canonical_url": "https://github.com/lowelltwong-alt/lairca-logos-grounded-theological-model/blob/84bb0478c84b04df838114fc50703baa7d3f3f7a/README.md",
-          "observation_time": "2026-08-27T20:03:00Z",
-          "evidence_class": "source_owned_public",
-          "access_level": "anonymous_public",
-          "source_owned": true,
-          "generated": false,
-          "non_claims": [
-            "Archived context only."
-          ],
-          "repository": "lairca-logos-grounded-theological-model"
-        }
-      ],
-      "access": "anonymous_public",
-      "non_claims": [
-        "Not current authority."
       ]
     },
     {

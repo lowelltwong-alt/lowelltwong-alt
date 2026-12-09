@@ -41,7 +41,7 @@ Treat the repository as a public design/reference build with source-owned implem
 
 ## Access-controlled systems
 
-These systems are not part of the 18-repository public inventory, and their GitHub links may return `404` without authorized account access. The descriptions below are owner-approved public summaries, not anonymous source proof. Ask Lowell for permission before inspection; access to one system does not grant access to the other or to any deeper private core. The public Albert Copilot Studio Design repository above is distinct from the private Albert Mock Trial Workbench route below.
+These systems are not part of the 17-repository public inventory, and their GitHub links may return `404` without authorized account access. The descriptions below are owner-approved public summaries, not anonymous source proof. Ask Lowell for permission before inspection; access to one system does not grant access to the other or to any deeper private core. The public Albert Copilot Studio Design repository above is distinct from the private Albert Mock Trial Workbench route below.
 
 ### Digital Asset Directory (DAD)
 
